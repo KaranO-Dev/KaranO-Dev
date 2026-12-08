@@ -8,7 +8,7 @@ Full-stack design engineer in Naples, Italy. I design interfaces and build them,
 
 | Project | Role | Scope | Links |
 |---|---|---|---|
-| **You Had to Be There** | Solo | A time-travel web app: type a night, a show, a person or a year and land on a wall of what was No. 1, on TV and in the news. 5,600+ walls across eight decades, a source under every card, drawn by a WebGL splat renderer. | [Live](https://hadtobethere.now) · [Case study](https://karano.me/work/you-had-to-be-there) |
+| **You Had to Be There** | Solo | A time-travel web app: type a night, a show, a person or a year and land on a wall of what was No. 1, on TV and in the news. 10,000 walls across eight decades, a source under every card, drawn by a WebGL splat renderer. | [Live](https://hadtobethere.now) · [Case study](https://karano.me/work/you-had-to-be-there) |
 | **Offbeat** | Solo | Turns a set of photos and a song into a video cut on the beat, natively on Mac, iPhone and iPad and on the web. 1,000+ automated tests. | [Site](https://offbeat.karano.me) · [App Store](https://apps.apple.com/app/id6828072131) · [Case study](https://karano.me/work/offbeat) |
 | **MANUS** | Solo | Pinch the light to play: a hand-tracked laser harp in the browser, and a native Android app in Kotlin and Jetpack Compose with a C++ sound engine. | [Live](https://manus.karano.me) · [Case study](https://karano.me/work/manus) · [Code](https://github.com/KaranO-Dev/manus-web) |
 | **karano.me** | Solo | Next.js and React on a design system I built, with contrast measured live from its tokens and an MCP server for AI assistants. More than 100 Playwright tests run before every release. | [Site](https://karano.me) · [Design system](https://karano.me/system) |
